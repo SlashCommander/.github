@@ -1,0 +1,2 @@
+# .github
+SlashCommander Information
