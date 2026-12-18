@@ -9,7 +9,7 @@
 
 </div>
 
-## Open-source Discord API projects for .NET
+## Open Source Discord API projects for .NET
 
 <b>Built with</b>&nbsp; <a href="https://dotnet.microsoft.com"><img src="https://raw.githubusercontent.com/SlashCommander/.github/main/profile/assets/tech/dotnet-logo.png" alt="" width="18" align="top" /></a>&nbsp;<a href="https://dotnet.microsoft.com">.NET</a> &nbsp;·&nbsp; <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://raw.githubusercontent.com/SlashCommander/.github/main/profile/assets/tech/csharp-128.png" alt="" width="20" align="top" /></a>&nbsp;<a href="https://learn.microsoft.com/dotnet/csharp/">C#</a> &nbsp;&nbsp;&nbsp; <b>Made for</b>&nbsp; <a href="https://discord.com/developers/docs"><img src="https://raw.githubusercontent.com/SlashCommander/.github/main/profile/assets/tech/Discord-Symbol-Blurple.png" alt="" width="22" align="top" /></a>&nbsp;<a href="https://discord.com/developers/docs">Discord</a>
 
